@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+
+lending:
+  max-active-loans: 3
+  loan-duration-days: 14
+  allow-borrow-with-overdue: false
+
+jwt:
+  secret: test-secret-key-for-testing-purposes-minimum-256-bits-required
+  expiration: 86400000
+
+logging:
+  level:
+    root: INFO
+    com.demandlane: DEBUG
